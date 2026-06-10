@@ -16,8 +16,3 @@ This project bridges standard computer science with quantitative finance, focusi
 ## Installation & Execution
 Ensure you have Python 3 installed, then clone the repository and install the required dependencies:
 
-```bash
-git clone <your-repo-link>
-cd financial-trend-predictor
-pip install -r requirements.txt
-python main.py
