@@ -13,6 +13,3 @@ This project bridges standard computer science with quantitative finance, focusi
 * `model.py`: The core mathematical engine. Pre-processes the target vector and feature matrix, appends intercept variables, and handles singular matrix exceptions during inversion.
 * `main.py`: Orchestrates an 80/20 chronological Train/Test split and executes the final backtest to evaluate directional accuracy against hidden market data.
 
-## Installation & Execution
-Ensure you have Python 3 installed, then clone the repository and install the required dependencies:
-
